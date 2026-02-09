@@ -1,0 +1,64 @@
+name: Bug Report
+description: Report a bug or incorrect result from an mxio tool
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug! Please fill out the details below so we can investigate.
+
+  - type: input
+    id: tool
+    attributes:
+      label: Which tool?
+      description: Which mxio tool is affected?
+      placeholder: "e.g., SPF Checker, DKIM Checker, Header Analyzer"
+    validations:
+      required: true
+
+  - type: input
+    id: domain
+    attributes:
+      label: Domain or IP
+      description: What domain or IP were you checking? (if applicable)
+      placeholder: "e.g., example.com"
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What actually happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we reproduce the issue?
+      placeholder: |
+        1. Go to https://mxio.io/tools/spf-checker
+        2. Enter example.com
+        3. Click Check
+        4. See incorrect result...
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser & OS
+      placeholder: "e.g., Chrome 121 on macOS 15"
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Screenshots, API responses, or anything else that might help.

@@ -1,0 +1,35 @@
+name: General Feedback
+description: Share general feedback, questions, or suggestions
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to share your thoughts! All feedback helps us improve mxio.
+
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+      description: Tell us what's on your mind — what's working well, what could be better, or any questions you have.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: sentiment
+    attributes:
+      label: Overall experience
+      options:
+        - Love it
+        - It's good, but could be better
+        - Having some issues
+        - Frustrated
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Anything else?
+      description: Screenshots, suggestions, or context.
